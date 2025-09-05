@@ -1,9 +1,3 @@
--- GUI to Lua
------
--- Version: 2.0.
--- Made by chrisopdemobiel.
-
--- Instances:
 local Players = game:GetService("Players")
 local pemain = Players.LocalPlayer
 local ScreenGui = Instance.new("ScreenGui")
@@ -39,7 +33,6 @@ local UiCorner_3 = Instance.new("UICorner")
 local UiCorner_4 = Instance.new("UICorner")
 local UiStroke_7 = Instance.new("UIStroke")
 local UiGradient_10 = Instance.new("UIGradient")
---Properties:
 
 ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
@@ -399,8 +392,6 @@ local newgradient = Instance.new("UIGradient")
 newgradient.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 1.00), NumberSequenceKeypoint.new(0.50, 0.54), NumberSequenceKeypoint.new(1.00, 1.00)}
 newgradient.Parent = uistrokenew
 newgradient.Rotation = 95
---//SCRIPT
-
 BackGround.Draggable = true
 BackGround.Active = true
 Username.Text = pemain.DisplayName
